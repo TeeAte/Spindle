@@ -2,6 +2,8 @@
 
 # Spindle
 
+简体中文 | [English](README.en.md)
+
 **面向实体光驱的 macOS 原生工具。** 在一个窗口里查看光驱和盘片信息、刻录镜像、提取数据、播放和抓取音频 CD，并校验读写结果。
 
 Spindle 使用 SwiftUI 构建，支持中文和英文界面。最低部署目标为 macOS 14 Sonoma，主要开发环境为 Apple Silicon。可用功能取决于光驱、盘片和本机安装的工具。
