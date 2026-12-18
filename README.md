@@ -1,3 +1,5 @@
+<img src="spindle-icon.png" alt="Spindle 应用图标" width="96" height="96">
+
 # Spindle
 
 **面向实体光驱的 macOS 原生工具。** 在一个窗口里查看光驱和盘片信息、刻录镜像、提取数据、播放和抓取音频 CD，并校验读写结果。
