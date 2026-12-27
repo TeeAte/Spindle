@@ -6,9 +6,20 @@
 
 **面向实体光驱的 macOS 原生工具。** 在一个窗口里查看光驱和盘片信息、刻录镜像、提取数据、播放和抓取音频 CD，并校验读写结果。
 
-[下载最新版 Spindle.dmg](https://github.com/TeeAte/Spindle/releases/latest/download/Spindle.dmg) · [查看发布记录](https://github.com/TeeAte/Spindle/releases)
+[下载最新正式版](https://github.com/TeeAte/Spindle/releases/latest) · [所有版本](https://github.com/TeeAte/Spindle/releases)
 
-v2.5 适用于搭载 Apple 芯片、运行 macOS 14 Sonoma 或更高版本的 Mac。打开 DMG，将 Spindle 拖入「应用程序」即可安装。界面支持简体中文和英文，具体功能取决于光驱和盘片。
+## 选择安装包
+
+需要 macOS 14 Sonoma 或更高版本。在苹果菜单  中打开「关于本机」，按芯片或处理器选择发布页 **Assets** 下的 DMG。
+
+| 关于本机 | 安装包文件名示例 |
+| --- | --- |
+| Apple 芯片（M 系列） | `Spindle-2.6-arm64.dmg` |
+| Intel 处理器 | `Spindle-2.6-x86_64.dmg` |
+
+v2.6 起分架构打包。v2.5 的 `Spindle.dmg` 仅支持 Apple 芯片。如果发布页没有列出对应架构的附件，请勿安装其他架构的版本。Intel 版已通过 Rosetta 环境下的软件测试，尚未在 Intel Mac 上实测光驱读写。
+
+打开 DMG，将 Spindle 拖入「应用程序」即可安装。界面支持简体中文和英文，具体功能取决于光驱和盘片。
 
 ## 功能
 

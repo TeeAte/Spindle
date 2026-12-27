@@ -6,9 +6,20 @@
 
 **A native macOS utility for physical optical drives.** Inspect drives and discs, burn images, extract data, play and rip audio CDs, and verify results in one window.
 
-[Download Spindle.dmg](https://github.com/TeeAte/Spindle/releases/latest/download/Spindle.dmg) · [Release notes](https://github.com/TeeAte/Spindle/releases)
+[Download the latest release](https://github.com/TeeAte/Spindle/releases/latest) · [All releases](https://github.com/TeeAte/Spindle/releases)
 
-The v2.5 build requires an Apple Silicon Mac running macOS 14 Sonoma or later. Open the DMG and drag Spindle into Applications. The interface supports English and Simplified Chinese. Available features depend on your drive and disc.
+## Choose an installer
+
+Spindle requires macOS 14 Sonoma or later. Open **Apple menu → About This Mac** and match your chip or processor to the DMG under **Assets** on the release page.
+
+| About This Mac | Example installer name |
+| --- | --- |
+| Apple silicon (M series) | `Spindle-2.6-arm64.dmg` |
+| Intel processor | `Spindle-2.6-x86_64.dmg` |
+
+Starting with v2.6, each architecture gets its own installer. The v2.5 `Spindle.dmg` supports Apple silicon only. If your architecture is missing from a release, skip that version. The Intel build passed software tests under Rosetta. Optical drive operations on Intel hardware remain unverified.
+
+Open the DMG and drag Spindle into Applications. The interface supports English and Simplified Chinese. Available features depend on your drive and disc.
 
 ## Features
 
